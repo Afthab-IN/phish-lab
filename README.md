@@ -2,7 +2,7 @@
 
 A phishing awareness program for a 162-person clinic group: realistic healthcare lures, a seeded behavioural simulation of every campaign, a hands-on inbox you can try yourself, and a training loop that ends in a verifiable certificate.
 
-**Live demo:** https://phish-lab.vercel.app
+**Live demo:** https://afthab-phish-lab.vercel.app
 
 Everything runs in your browser. No real email is sent, no server stores anything, and the clinic group (Cedarline Health) and its staff are fictional.
 
